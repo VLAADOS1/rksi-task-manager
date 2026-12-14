@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% load bootstrap4 %}
+{% block content %}<div class="mx-auto" style="max-width: 42rem"><h1>{% if task %}Редактировать задачу{% else %}Новая задача{% endif %}</h1>
+<form method="post">{% csrf_token %}{% bootstrap_form form %}<button class="btn btn-primary">Сохранить</button>
+<a class="btn btn-link" href="{% url 'task-list' %}">Отмена</a></form></div>{% endblock %}

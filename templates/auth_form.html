@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% load bootstrap4 %}
+{% block content %}<div class="mx-auto" style="max-width: 34rem"><h1>{{ heading }}</h1><form method="post">
+{% csrf_token %}{% bootstrap_form form %}
+{% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+<button class="btn btn-primary">Продолжить</button></form></div>{% endblock %}

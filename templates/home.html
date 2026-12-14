@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="jumbotron"><h1>Мои задачи</h1><p>Записывайте дела, назначайте срок и отмечайте выполненное.</p>
+{% if user.is_authenticated %}<a class="btn btn-primary" href="{% url 'task-list' %}">Открыть задачи</a>
+{% else %}<a class="btn btn-primary" href="{% url 'register' %}">Зарегистрироваться</a>{% endif %}</div>
+{% endblock %}
